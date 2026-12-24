@@ -1,0 +1,36 @@
+#record,.exhibit>*{min-width:0}
+.accolade{font-weight:500;line-height:1.7;border-left:3px solid var(--orange);padding:2px 0 2px 15px;margin:16px 0}
+.accolade strong{display:block;color:var(--orange);font-size:13px;letter-spacing:.06em}
+.read-links{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.read-link{border:1px solid var(--teal);border-radius:8px;color:var(--teal);padding:9px 15px;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:22px;font-weight:650}
+.read-link span{font-size:13px;white-space:nowrap}
+.read-link.primary,.read-link:hover{background:var(--teal);color:#fff}
+.read-link.primary:hover{background:var(--ink)}
+.original{min-width:0}
+.original.large{margin:20px 0}
+.original button{width:100%;display:block;position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;cursor:zoom-in;background:white}
+.original button:hover{outline:2px solid var(--teal)}
+.original img{display:block;width:100%;height:auto}
+.original i{position:absolute;right:7px;top:7px;font:700 20px/32px Arial;color:white;width:32px;background:#002d3dd1;border-radius:50%}
+.original figcaption{margin-top:6px;line-height:1.6;font-size:14px}
+.original figcaption b{color:var(--teal);margin-right:7px;font-family:Arial,sans-serif}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:15px 0 24px}
+.picks .original figcaption{font-size:13px}
+#record h4{color:var(--teal);font-size:19px;line-height:1.5;margin:5px 0 8px}
+.focus-note{background:#f9f1e6;margin-top:22px;padding:16px 22px}
+.focus-note h4{color:#99431b!important}
+.references{margin-top:28px;padding-top:12px;border-top:1px solid var(--line)}
+.references span{font-size:14px;font-weight:normal;color:var(--muted)}
+#record .gallery img{height:clamp(110px,12vw,180px);object-fit:contain;background:#f1f3ef}
+.show-full{color:var(--teal);font-size:14px;text-decoration:underline;text-underline-offset:4px;padding-block:6px}
+#sources li{margin-bottom:6px}
+@media(min-width:1050px){#selector{position:sticky;top:12px}}
+@media(max-width:780px){.read-links{gap:7px}.read-link{font-size:14px;gap:14px}.picks{gap:10px}}
+@media(max-width:570px){
+ .picks{grid-template-columns:1fr}
+ .picks .original{display:grid;grid-template-columns:47% 1fr;gap:10px;align-items:center}
+ .picks .original i{right:3px;top:3px;width:22px;font-size:14px;line-height:22px}
+ .read-link{width:100%;min-height:44px}
+ .focus-note{padding:12px 15px}
+ .references span{display:block}
+}

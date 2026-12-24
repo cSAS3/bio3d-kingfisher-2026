@@ -1,0 +1,17 @@
+:root{--paper:#f5faf9;--ink:#073e41;--muted:#395954;--green:#08695f}
+.shell{width:min(1250px,100%)}
+.mast .shell{display:flex;gap:1rem;padding-block:.65rem;flex-wrap:wrap}
+.mast .brand{font-size:1.24rem;letter-spacing:-.03em}
+.mast .shell nav{gap:.7rem 1.1rem;font-size:.93rem}
+.mast a{text-decoration:none}
+.mast a:hover{text-decoration:underline}
+.mast .quiet{font-size:.92rem;padding:.25rem .7rem}
+.intro h1{font-size:clamp(1.5rem,3vw,2rem)}
+.intro{padding-top:1rem}
+.intro p{color:var(--muted)}
+.steps button{white-space:normal;padding:8px clamp(4px,1.3vw,18px)}
+.static-stage,.plate{max-height:415px}
+.fcontrols button{font-size:.91rem;min-height:36px}
+#reset-memo{font-size:.9rem;color:#753921}
+@media (max-width:700px){.mast .shell{gap:.5rem}.mast .shell nav{gap:.6rem;justify-content:flex-start;font-size:.88rem}.steps button{font-size:.84rem}.intro p{font-size:.93rem}.static-stage{max-height:55vh} .fields>*{min-width:0} }
+@media print{.mast{display:none}}

@@ -1,0 +1,88 @@
+html.bio-reader-open {overflow:hidden}
+#reader {
+  --rd-bg:#102e36; --rd-light:#abebdc; --rd-rule:#446067;
+  position:fixed; inset:0; box-sizing:border-box;
+  width:100%; height:100%; height:100dvh; max-height:none; max-width:none;
+  margin:0; padding:0; border:0; overflow:hidden;
+  color:white; background:var(--rd-bg); font-size:16px; line-height:1.55;
+  overscroll-behavior:contain;
+}
+#reader::backdrop {background:#071e22}
+#reader[open] {display:grid; grid-template-rows:auto minmax(0,1fr) auto}
+#reader [hidden] {display:none}
+#reader button {
+  padding:4px 15px; font-size:15px; font-weight:600; min-height:40px;
+  white-space:nowrap; flex:none; color:inherit; background:none; border:1px solid var(--rd-rule);
+  border-radius:8px; touch-action:manipulation;
+}
+#reader button:hover:not(:disabled) {background:#29545b; border-color:#92ccbf}
+#reader button:disabled {cursor:default; opacity:.38}
+#reader button:focus-visible,#reader-stage:focus-visible {outline:2px solid #ffbf83; outline-offset:-3px}
+#reader .rd-bar {
+  display:flex; min-width:0; align-items:center; gap:12px;
+  padding:10px clamp(12px,3vw,42px); padding-top:max(10px,env(safe-area-inset-top));
+  border-bottom:1px solid var(--rd-rule);
+}
+#reader-team {color:var(--rd-light); flex-shrink:0}
+#reader-title {overflow:hidden; text-overflow:ellipsis; white-space:nowrap; margin-right:auto}
+#reader #reader-zoom {min-width:6.5em}
+#reader #reader-close {color:#103c3d; background:#f5fbf9; border:0}
+#reader #reader-close:hover {background:var(--rd-light)}
+#reader #reader-close span {margin-left:3px; font-size:1.2em; line-height:1}
+#reader-stage {
+  display:flex; flex-wrap:nowrap; align-items:flex-start; gap:6px;
+  min-width:0; min-height:0; background:#071e22; overflow:auto; overscroll-behavior:contain;
+  user-select:none; -webkit-user-select:none; touch-action:pan-y pinch-zoom;
+  scrollbar-color:#4f7377 #071e22;
+}
+#reader-page {display:block; margin:auto; flex:none; max-width:none; cursor:zoom-in; background:white}
+#reader-stage.rd-large {touch-action:auto}
+#reader-stage.rd-large #reader-page {cursor:grab}
+#reader-stage.rd-large #reader-page:active {cursor:grabbing}
+#reader-stage:has(#reader-page[hidden]) {flex-direction:column; align-items:center; justify-content:center}
+#reader-load {font-size:15px; padding:6px; text-align:center; color:#cbdbda}
+#reader .rd-info {
+  display:grid; justify-items:center; gap:9px; padding:10px 16px;
+  padding-bottom:max(10px,env(safe-area-inset-bottom)); border-top:1px solid var(--rd-rule);
+  min-width:0; grid-template-columns:minmax(0,1fr);
+}
+#reader .rd-label {
+  display:flex; align-items:baseline; justify-content:center; gap:16px;
+  max-width:100%; font-size:clamp(14px,1.15vw,18px);
+}
+#reader-count {white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--rd-light)}
+#reader-caption {max-height:15vh; overflow:auto}
+#reader .rd-controls {display:flex; gap:12px; align-items:center; max-width:100%}
+#reader-pages {
+  display:flex; align-items:center; gap:4px; position:relative; min-width:0;
+  overflow-x:auto; scrollbar-color:var(--rd-rule) var(--rd-bg); scrollbar-width:thin;
+}
+#reader-pages button {padding:0 7px; min-width:40px; font-variant-numeric:tabular-nums; border:1px solid transparent}
+#reader-pages button[aria-current=page],#reader-pages button[aria-current=page]:hover {
+  color:#083732; background:var(--rd-light);
+}
+#reader-help {color:#c0d2d1; font-size:13px; line-height:1.4; text-align:center; margin:0}
+@media(max-width:650px), (max-height:560px) {
+  #reader .rd-bar {gap:8px; padding:6px 10px; font-size:14px}
+  #reader button {font-size:14px; min-height:38px; padding:4px 10px}
+  #reader #reader-zoom {min-width:5.8em}
+  #reader .rd-info {gap:6px; padding:8px 10px; padding-bottom:max(8px,env(safe-area-inset-bottom))}
+  #reader .rd-label {gap:10px; font-size:14px}
+  #reader .rd-controls {gap:6px}
+  #reader-pages button {min-width:37px}
+  #reader-help {font-size:12px}
+}
+@media(max-height:560px) {
+  #reader .rd-bar {padding-block:3px}
+  #reader .rd-info {padding:3px 9px; gap:8px; grid-template-columns:minmax(0,1fr) minmax(0,43%); align-items:center}
+  #reader .rd-info:has(.rd-controls[hidden]) {grid-template-columns:minmax(0,1fr)}
+  #reader .rd-label {font-size:13px; justify-self:start}
+  #reader .rd-controls {justify-self:end}
+  #reader-help {display:none}
+  #reader button {min-height:34px}
+}
+@media(max-width:365px) {
+  #reader .rd-bar {gap:5px}
+  #reader #reader-close span {display:none}
+  #reader .rd-controls>button span {display:none}
+}

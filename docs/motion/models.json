@@ -1,0 +1,58 @@
+[
+  {
+    "id": "rise",
+    "title": "上昇飛行",
+    "english": "Ascent",
+    "rev": "R48",
+    "clip": "AlcedoRise48",
+    "file": "AlcedoRise48.glb",
+    "duration": 0.25,
+    "rate": 0.03125,
+    "sha256": "f6015959a50a172d7f9f6d3910f4d00366e1198640cccfbda6d19d9ee352f6e6",
+    "bytes": 33598676,
+    "keys": 385,
+    "beats": 4
+  },
+  {
+    "id": "level",
+    "title": "水平飛行",
+    "english": "Level flight",
+    "rev": "R49",
+    "clip": "AlcedoLevel49",
+    "file": "AlcedoLevel49.glb",
+    "duration": 0.25,
+    "rate": 0.03125,
+    "sha256": "87bddb1d20734c63b83854f9eaac609387e7e6fd26c6e3136b39a693f59a2f6a",
+    "bytes": 33598844,
+    "keys": 385,
+    "beats": 4
+  },
+  {
+    "id": "hover",
+    "title": "ホバリング",
+    "english": "Hovering",
+    "rev": "R49",
+    "clip": "AlcedoHover49",
+    "file": "AlcedoHover49.glb",
+    "duration": 0.2222222222222222,
+    "rate": 0.03125,
+    "sha256": "740698f0a1818bd9fb1e566f5ede56c0aaa0ad079c27b6105b26b34da0d26462",
+    "bytes": 33868580,
+    "keys": 385,
+    "beats": 4
+  },
+  {
+    "id": "look",
+    "title": "枝上の見回し",
+    "english": "Perched scanning",
+    "rev": "R49",
+    "clip": "AlcedoLook49",
+    "file": "AlcedoLook49.glb",
+    "duration": 6,
+    "rate": 1,
+    "sha256": "d7def078237c43d9c1a0516eb3f8966b5c1909ec24030a885b392fee337a742c",
+    "bytes": 28954248,
+    "keys": 721,
+    "beats": 0
+  }
+]

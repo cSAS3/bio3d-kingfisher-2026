@@ -1,0 +1,44 @@
+{
+  "R01": {
+    "displayLabel": "横（右向き）",
+    "previewSrc": "../assets/reference-previews/R01.webp",
+    "crop": {
+      "x": 10.7421875,
+      "y": 14.32291667,
+      "width": 70.80078125,
+      "height": 71.61458333
+    },
+    "sourcePage": "https://www.inaturalist.org/photos/350405908",
+    "observer": "renshuchu",
+    "license": "CC0",
+    "lowResolution": false
+  },
+  "R06": {
+    "displayLabel": "横（左向き）",
+    "previewSrc": "../assets/reference-previews/R06.webp",
+    "crop": {
+      "x": 9.765625,
+      "y": 16.92708333,
+      "width": 74.21875,
+      "height": 83.07291667
+    },
+    "sourcePage": "https://www.inaturalist.org/photos/462123097",
+    "observer": "leaf0605",
+    "license": "CC0",
+    "lowResolution": false
+  },
+  "R03": {
+    "displayLabel": "背面",
+    "previewSrc": "../assets/reference-previews/R03.webp",
+    "crop": {
+      "x": 39.0625,
+      "y": 36.62109375,
+      "width": 27.99479167,
+      "height": 33.203125
+    },
+    "sourcePage": "https://www.inaturalist.org/photos/368458609",
+    "observer": "leaf0605",
+    "license": "CC0",
+    "lowResolution": true
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; media-src 'self' blob:; worker-src 'self' blob:; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>動く3Dと比べる｜Bio3D Lab</title>
+<meta name="description" content="カワセミの実写と動く3Dモデルを並べ、見たい瞬間や向きを選んで比較図を作成できます。">
+<link rel="stylesheet" href="workshop.css">
+<link rel="stylesheet" href="flight3d.css">
+<link rel="stylesheet" href="capture-board.css">
+<link rel="stylesheet" href="cc0-picker.css">
+<script defer src="glb-file.js"></script>
+<script defer src="cc0-picker.js"></script>
+<script defer src="flight-media.js"></script>
+<script defer src="capture-board.js"></script>
+<script defer src="flight3d.js"></script>
+</head>
+<body><main>
+<nav aria-label="教材メニュー" class="bar lab-links">
+  <a href="../atlas.html" class="lab-home">Bio3D Lab</a>
+  <a href="index.html">静止3Dと比べる</a>
+  <a href="../index.html?motion=rise">上昇飛行を観察する</a>
+  <a href="#capture-board">作った比較図</a>
+  <a href="guide.html">使い方</a>
+  <a href="../credits/index.html">出典と利用条件</a>
+</nav>
+<h1>動きを止めて、実写と比べよう</h1>
+<p class="lead">まずは3Dの「再生」を押してみましょう。気になる瞬間で止め、ドラッグで向きを変えると、写真や動画と見比べられます。</p>
+<noscript>この画面ではJavaScriptが必要です。</noscript>
+<div class="duet" id="duet">
+<section class="pane" aria-label="実写の観察">
+<div class="pane-head"><h2>実写</h2><button disabled id="videos" type="button">動画を見る</button><button disabled id="more-photos" type="button">写真一覧から探す</button></div>
+<label class="selector"><span>写真・動画を選ぶ</span><select id="real-select" disabled></select></label>
+<div class="real-stage"><img id="real-photo" hidden alt=""><video id="real-video" muted playsinline preload="metadata" hidden aria-label="カワセミの実写動画"></video><p id="real-error" role="status">実写を読み込んでいます…</p></div>
+<div class="pane-bottom">
+<div id="film-controls" hidden>
+<div class="bar"><button class="accent" id="film-play" aria-describedby="film-time" type="button">再生</button><button id="film-back" type="button">前のコマ</button><button id="film-next" type="button">次のコマ</button><output aria-live="off" id="film-time"></output></div>
+<input type="range" id="film-seek" min="0" step="1" max="1" value="0" aria-label="実写動画のコマ">
+</div>
+<div class="bar"><button id="crop" hidden type="button">元の構図を見る</button><button id="match" type="button" disabled>実写に近い3Dの姿勢を試す</button></div>
+<p><span id="real-info"></span> <a id="source-link" href="../credits/index.html#photos" target="_blank" rel="noopener" hidden>出典・加工 ↗</a></p><p id="real-warn"></p>
+</div></section>
+<fieldset class="pane" id="motion-controls" disabled aria-label="3Dの操作">
+<div class="pane-head"><h2>動く3D</h2>
+<span>成鳥・4つの動作</span></div>
+<label class="selector"><span>動きを選ぶ</span><select id="clip"></select></label>
+<div id="motion-stage"><p class="empty">3Dを準備しています…</p></div>
+<div class="pane-bottom">
+<div class="bar"><button class="accent" id="play" aria-describedby="time-display" type="button">再生</button><button id="prev" type="button">少し戻る</button><button id="next" type="button">少し進む</button>
+<select id="speed" aria-label="3Dの再生速度"><option value="0.015625">1/64倍速</option><option value="0.03125">1/32倍速</option><option value="0.0625">1/16倍速</option><option value="0.125">1/8倍速</option><option value="0.25">1/4倍速</option><option value="0.5">1/2倍速</option><option value="1">等速</option></select><output aria-live="off" id="time-display">0.000 秒</output></div>
+<input type="range" id="seek" min="0" max="1" step="0.00001" value="0" aria-label="3Dの時刻">
+<div class="bar" id="landmarks" aria-label="代表的な姿勢"></div>
+<div class="bar"><button id="angle-left" type="button">左に回す</button><button id="angle-right" type="button">右に回す</button><button id="near" type="button">拡大</button><button id="far" type="button">縮小</button><button id="reset-view" type="button">向きを戻す</button></div>
+</div></fieldset></div>
+<div class="bar capture-line"><button id="take-picture" type="button" disabled>この瞬間で比較図を作る</button><span id="picture-status" role="status">実写と3Dを並べた図に印とメモを加えて、画像として保存できます。</span></div>
+<p id="motion-status" role="status">動くモデルを準備しています。</p>
+<div id="motion-picker" hidden><button id="retry" type="button">教材を読み直す</button> 　<a href="index.html">静止3Dと比べる</a></div>
+<details class="tips"><summary>何を比べられる？　見方のヒントと出典</summary>
+<p id="hint"></p>
+<p>「実写に近い3Dの姿勢を試す」は、見比べやすい動き・時刻・方向を呼び出します。選んだ写真や動画から実際の姿勢を測ったものではありません。</p>
+<p>3Dはすべて成鳥です。実写には幼鳥や年齢が不明な個体もいます。角度や光の違いで、何が変わるでしょうか。</p>
+<p>胴の位置を固定しています。飛び方や顔の向きは観察をもとに設計した動作で、実際の飛行距離や重心を示すものではありません。</p>
+<p id="source-detail"></p>
+<a id="model-link" href="../credits/index.html#models" target="_blank" rel="noopener">3Dモデルの出典と利用条件 ↗</a></details>
+<details class="tips"><summary>図を作らず、観察メモだけ残す</summary>
+<button type="button" id="capture">3Dの時刻と向きをメモに入れる</button>
+<label for="memo">観察メモ</label><textarea id="memo" rows="4" maxlength="3200"></textarea>
+<button id="download-note" type="button">メモをテキストで保存</button><p id="memo-status" role="status">メモは自動保存されません。画面を離れる前に保存してください。</p></details>
+</main></body></html>

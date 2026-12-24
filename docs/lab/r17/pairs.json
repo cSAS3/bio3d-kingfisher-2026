@@ -1,0 +1,254 @@
+[
+  {
+    "id": "p380105514",
+    "modelId": "level",
+    "preset": {
+      "clip": "AlcedoLevel49",
+      "time": 0,
+      "azimuth": -80,
+      "elevation": -22,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "p380105447",
+    "modelId": "level",
+    "preset": {
+      "clip": "AlcedoLevel49",
+      "time": 0.046875,
+      "azimuth": -85,
+      "elevation": -10,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "p380105623",
+    "modelId": "level",
+    "preset": {
+      "clip": "AlcedoLevel49",
+      "time": 0.012,
+      "azimuth": -134,
+      "elevation": 22,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "p380156070",
+    "modelId": "rise",
+    "preset": {
+      "clip": "AlcedoRise48",
+      "time": 0.0184,
+      "azimuth": 15,
+      "elevation": -19,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "p380105483",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 1.4,
+      "azimuth": 128,
+      "elevation": 0,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p380105674",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 3.6,
+      "azimuth": 47,
+      "elevation": -4,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p100099081",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": -48,
+      "elevation": 14,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p344216131",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": -29,
+      "elevation": 16,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p344216168",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": -7,
+      "elevation": 30,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p59895873",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 43,
+      "elevation": 15,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p698055454",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": -154,
+      "elevation": -10,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p177022473",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 118,
+      "elevation": 5,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p461874034",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 68,
+      "elevation": 16,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p750395169",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 2.7,
+      "azimuth": -40,
+      "elevation": 26,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p726525429",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": -73,
+      "elevation": 0,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "p763783862",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 6,
+      "elevation": 2,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "pHover",
+    "modelId": "hover",
+    "preset": {
+      "clip": "AlcedoHover49",
+      "time": 0.016,
+      "azimuth": 148,
+      "elevation": 46,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "pPair",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 22,
+      "elevation": 1,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "vreturn",
+    "modelId": "rise",
+    "preset": {
+      "clip": "AlcedoRise48",
+      "time": 0.004,
+      "azimuth": -157,
+      "elevation": 23,
+      "viewHeight": 0.235,
+      "speed": 0.03125
+    }
+  },
+  {
+    "id": "vperch",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 0,
+      "azimuth": 110,
+      "elevation": 1,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  },
+  {
+    "id": "vfish",
+    "modelId": "look",
+    "preset": {
+      "clip": "AlcedoLook49",
+      "time": 2.7,
+      "azimuth": -93,
+      "elevation": 2,
+      "viewHeight": 0.205,
+      "speed": 1
+    }
+  }
+]

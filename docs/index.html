@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f8f3"><title>カワセミの動きを見る｜生物百科事典 3.0 · Bio3D 2026</title>
+<meta name="description" content="飛ぶ姿、止まる姿。カワセミの成鳥を好きな方向から観察する4つの立体モデル。野外写真・動画と比べ、Bio3Dコンテスト2026の9班の発見に触れてください。">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="motion/gallery.css">
+<script>if(new URLSearchParams(location.search).get('embed')==='1')document.documentElement.classList.add('embed')</script>
+<script defer src="motion/three.js"></script><script defer src="motion/reader.js"></script><script defer src="motion/gallery.js"></script>
+</head><body>
+<header><a class="brand" href="./"><svg width="47" height="42" viewBox="0 0 46 40" aria-hidden="true"><path fill="#046768" d="M1 38 10 12 23 8 16 22Z"/><path fill="#0a97b1" d="m10 12 12-10 7 1 6 6-12-1Z"/><path fill="#eb7924" d="m16 22 7-14 12 1-6 11-14 10Z"/><path fill="#072f35" d="m33 8 13 5-13-1Z"/><circle cx="27" cy="6" r="1.7" fill="white"/></svg>Bio3D <small>2026</small></a>
+<nav><a href="atlas.html">カワセミ図鑑</a><a href="results/index.html">成果展<span>・9班の発表</span></a><a href="lab/index.html">静止3D<span>と比較</span></a><a href="credits/index.html">出典<span>・引用</span></a></nav></header>
+<main id="experience">
+<section class="modes" aria-label="動きの選択">
+<button data-mode="rise" aria-pressed="true">上昇飛行</button><button data-mode="level">水平飛行</button><button data-mode="hover">ホバリング</button><button data-mode="look">見回し</button>
+</section>
+<section class="stage" aria-label="3Dの観察">
+<canvas id="view" tabindex="0" aria-label="ドラッグで回転、ホイールかピンチで拡大。矢印でコマ送り、スペースで再生と停止"></canvas>
+<div class="heading"><span>ALCEDO ATTHIS　/　成鳥</span><h1>カワセミ<span id="rev"></span></h1></div>
+<div class="tools"><button id="full" aria-label="全画面切替" title="全画面">⛶</button><button id="plus" aria-label="拡大">＋</button><button id="minus" aria-label="縮小">−</button><button id="reset" aria-label="視点を戻す">↺</button></div>
+<div class="load" id="status" role="status"><span id="message">読み込み中</span><button id="retry" hidden>再読み込み</button></div>
+<div class="angles" aria-label="観察方向"><button data-view="0,2">正面</button><button data-view="90,2">横</button><button data-view="0,90">背側</button><button data-view="0,-90">腹側</button><button id="spin" aria-pressed="false">自動回転</button></div>
+</section>
+<section class="console">
+<div class="line"><span id="action">上昇飛行</span><p id="hint">翼を折り返すとき、長い羽はどの方向に重なるでしょう？</p><a target="_top" id="compare" href="lab/flight3d.html?motion=rise">実写と比べる →</a></div>
+<div class="playbar">
+<button id="play" disabled>再生</button><button id="prev" aria-label="1コマ戻す">◀</button><button id="next" aria-label="1コマ進める">▶</button><select id="speed" aria-label="再生速度"></select>
+<div id="poses"></div><output id="stamp" for="pos"></output></div>
+<input id="pos" type="range" min="0" max="1536" value="0" step="1" aria-label="再生位置">
+</section>
+<footer><span>新谷正嶺　/　NIBB-CU Bio3D Hackathon Organizing Team</span><small>ドラッグで回転　ホイールで拡大　Shift＋ドラッグで移動</small><a target="_top" href="credits/index.html#models">出典・モデル入手</a><button disabled id="save">画像を保存 ↓</button></footer>
+</main></body></html>

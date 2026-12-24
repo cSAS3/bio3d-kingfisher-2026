@@ -1,0 +1,88 @@
+{
+  "release": "adult-motion-2026",
+  "defaultPair": "p380105514",
+  "models": [
+    {
+      "id": "rise",
+      "name": "AlcedoRise48",
+      "title": "上昇飛行",
+      "photo": "p380156070",
+      "label": "成鳥・上昇飛行（R48）",
+      "target": "0m 0.004m 0.012m",
+      "anchor": "torso",
+      "src": "../motion/AlcedoRise48.glb",
+      "bytes": 33598676,
+      "sha256": "f6015959a50a172d7f9f6d3910f4d00366e1198640cccfbda6d19d9ee352f6e6",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "id": "level",
+      "name": "AlcedoLevel49",
+      "title": "水平飛行",
+      "photo": "p380105514",
+      "label": "成鳥・水平飛行（R49）",
+      "target": "0m 0.004m 0.012m",
+      "anchor": "torso",
+      "src": "../motion/AlcedoLevel49.glb",
+      "bytes": 33598844,
+      "sha256": "87bddb1d20734c63b83854f9eaac609387e7e6fd26c6e3136b39a693f59a2f6a",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "id": "hover",
+      "name": "AlcedoHover49",
+      "title": "ホバリング",
+      "photo": "pHover",
+      "label": "成鳥・ホバリング（R49）",
+      "target": "0m 0.004m 0.012m",
+      "anchor": "torso",
+      "src": "../motion/AlcedoHover49.glb",
+      "bytes": 33868580,
+      "sha256": "740698f0a1818bd9fb1e566f5ede56c0aaa0ad079c27b6105b26b34da0d26462",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "id": "look",
+      "name": "AlcedoLook49",
+      "title": "枝上の見回し",
+      "photo": "p177022473",
+      "label": "成鳥・枝上の見回し（R49）",
+      "target": "0m 0.008m 0.011m",
+      "anchor": "torso",
+      "src": "../motion/AlcedoLook49.glb",
+      "bytes": 28954248,
+      "sha256": "d7def078237c43d9c1a0516eb3f8966b5c1909ec24030a885b392fee337a742c",
+      "suggestedSpeed": 1,
+      "loop": true
+    }
+  ],
+  "clips": [
+    {
+      "name": "AlcedoRise48",
+      "title": "上昇飛行",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "name": "AlcedoLevel49",
+      "title": "水平飛行",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "name": "AlcedoHover49",
+      "title": "ホバリング",
+      "suggestedSpeed": 0.03125,
+      "loop": true
+    },
+    {
+      "name": "AlcedoLook49",
+      "title": "枝上の見回し",
+      "suggestedSpeed": 1,
+      "loop": true
+    }
+  ]
+}
