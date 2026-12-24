@@ -10,7 +10,7 @@ The licensors offer their original contributions to these four adult models: **A
 - **ShareAlike.** If you share an adaptation, license your contributions to it under CC BY-SA 4.0, a later CC licence with the same elements, or a BY-SA Compatible License. Include the applicable licence text or a link to it.
 - **No additional restrictions.** Do not impose terms or effective technological measures that restrict the rights granted by the licence.
 
-See [CREDITS.md](CREDITS.md) for individual source notices and modifications. This notice does not relicense the source photos, recordings or datasets. CC0 and public-domain elements retain their status. The viewer code, other model versions and participant presentations are outside this grant. No trademark rights are granted. Exceptions and limitations remain available. The material is provided as is, without warranty, subject to the limits of applicable law (section 5 of the licence).
+See [MODEL_CREDITS.md](MODEL_CREDITS.md) for individual source notices and modifications. This notice does not relicense the source photos, recordings or datasets. CC0 and public-domain elements retain their status. The viewer code, other model versions and participant presentations are outside this grant. No trademark rights are granted. Exceptions and limitations remain available. The material is provided as is, without warranty, subject to the limits of applicable law (section 5 of the licence).
 
 ## 日本語
 
@@ -24,4 +24,4 @@ See [CREDITS.md](CREDITS.md) for individual source notices and modifications. Th
 - **継承**　翻案物を共有する場合は、翻案におけるご自身の寄与部分に、CC BY-SA 4.0、同じライセンス要素を持つ後継版、または表示–継承互換ライセンスを適用し、その条文またはリンクを添えてください。
 - **追加制限の禁止**　ライセンスで認められた権利の行使を制限する追加条件や技術的保護手段を課すことはできません。
 
-原写真・映像・データセットを一括して再許諾するものではありません。出典と加工内容は [CREDITS.md](CREDITS.md) に記載しています。CC0やパブリックドメインの扱いは変わりません。ビューアのコード、他の版のモデル、参加者の発表資料は対象外です。商標権の許諾を含まず、法令上の例外や権利制限は妨げません。適用法令で認められる限り、現状有姿で提供し、保証を伴いません（第5条）。
+原写真・映像・データセットを一括して再許諾するものではありません。出典と加工内容は [MODEL_CREDITS.md](MODEL_CREDITS.md) に記載しています。CC0やパブリックドメインの扱いは変わりません。ビューアのコード、他の版のモデル、参加者の発表資料は対象外です。商標権の許諾を含まず、法令上の例外や権利制限は妨げません。適用法令で認められる限り、現状有姿で提供し、保証を伴いません（第5条）。
