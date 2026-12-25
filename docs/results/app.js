@@ -61,6 +61,8 @@ function record(i){
  '<div class="next"><p>'+(story||n).next+'</p>'+
  '<a class="arrow" href="../index.html?motion='+motionForTeam[i]+'">開催後の3Dで見る：'+motionNames[motionForTeam[i]]+'</a></div>'+
  '<div class="pager"><button data-step="'+(i===1?9:i-1)+'">← 前の班</button><span>'+i+' / 9</span><button data-step="'+(i===9?1:i+1)+'">次の班 →</button></div>';
+ const authors=el('authors-'+i);
+ if(authors)el('record').querySelector('h3').after(authors.content.cloneNode(true));
 }
 function choose(i,scroll){
  record(i);

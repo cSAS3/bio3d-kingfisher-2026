@@ -1,4 +1,10 @@
 #record,.exhibit>*{min-width:0}
+.team-byline{display:flex;align-items:baseline;gap:14px;margin:13px 0 18px;line-height:1.6}
+.team-byline b{flex:none;font-size:13px;color:var(--teal);letter-spacing:.06em}
+.team-byline ul{display:flex;flex-wrap:wrap;gap:3px 1.15em;list-style:none;margin:0;padding:0;font-weight:650}
+.team-byline li{white-space:nowrap}
+.team-byline span{display:block;margin-top:2px;color:var(--muted);font-size:14px}
+@media(max-width:480px){.team-byline{display:block}.team-byline ul{margin-top:4px}}
 .accolade{font-weight:500;line-height:1.7;border-left:3px solid var(--orange);padding:2px 0 2px 15px;margin:16px 0}
 .accolade strong{display:block;color:var(--orange);font-size:13px;letter-spacing:.06em}
 .read-links{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
