@@ -30,7 +30,7 @@ iNaturalist掲載。以下は[CC0 1.0](https://creativecommons.org/publicdomain/
 
 # カワセミ成鳥の動く3Dモデル：飛行と枝上の4動作 / Animated Common Kingfisher (Alcedo atthis): Four Motions for 3D Observation
 
-Seine A. Shintani & NIBB-CU Bio3D Hackathon Organizing Team (2026), v1.0. 
+Seine A. Shintani & NIBB-CU Bio3D Hackathon Organizing Team (2026), v1.0. https://doi.org/10.5281/zenodo.25585324
 
 制作と記録　Seine A. Shintani（新谷正嶺）  
 制作・連絡担当 / Contact: [Seine A. Shintani](https://orcid.org/0000-0002-1084-2549), Chubu University  

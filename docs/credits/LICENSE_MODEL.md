@@ -2,7 +2,7 @@
 
 Seine A. Shintani & NIBB-CU Bio3D Hackathon Organizing Team  
 Animated Common Kingfisher (Alcedo atthis): Four Motions for 3D Observation, v1.0  
-
+https://doi.org/10.5281/zenodo.25585324
 
 The licensors offer their original contributions to these four adult models: **AlcedoRise48.glb**, **AlcedoLevel49.glb**, **AlcedoHover49.glb**, **AlcedoLook49.glb** and the accompanying original documentation under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/), limited to rights they can grant. You can share and adapt this material, including commercially. This summary does not replace the [legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
 
@@ -16,7 +16,7 @@ See [MODEL_CREDITS.md](MODEL_CREDITS.md) for individual source notices and modif
 
 新谷正嶺（Seine A. Shintani）・NIBB-CU Bio3D Hackathon Organizing Team  
 カワセミ成鳥の動く3Dモデル：飛行と枝上の4動作（バージョン1.0）  
-
+https://doi.org/10.5281/zenodo.25585324
 
 成鳥の4モデル（AlcedoRise48.glb、AlcedoLevel49.glb、AlcedoHover49.glb、AlcedoLook49.glb）と付属解説の独自の創作部分を、許諾者が権利を付与できる範囲で [クリエイティブ・コモンズ 表示–継承 4.0 国際（CC BY-SA 4.0）](https://creativecommons.org/licenses/by-sa/4.0/deed.ja) により提供します。商用を含め、共有・改変できます。以下は要約です。詳細は [ライセンス条文](https://creativecommons.org/licenses/by-sa/4.0/legalcode.ja) をご覧ください。
 
